@@ -1,0 +1,1 @@
+数据倾斜 hive.groupby.skewindata 为true
