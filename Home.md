@@ -1,1 +1,1 @@
-My wiki
+code search: http://opensearch.krugle.org/document/search/#language=Python&query=if%20%26&page=3
