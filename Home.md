@@ -1,1 +1,2 @@
 code search: http://opensearch.krugle.org/document/search/#language=Python&query=if%20%26&page=3
+jar with dependency: http://stackoverflow.com/questions/1729054/including-dependencies-in-a-jar-with-maven
